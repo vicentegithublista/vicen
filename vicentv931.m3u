@@ -23,9 +23,7 @@ refresh="3600"
 
 
 
-[03/12/2026 8:02] Ciriaco: ➡️ 🗓Agenda de hoy, jueves, 03/12/2026 ⬅️
 
-⚽️ FÚTBOL
 
 🏴 Premier
 👉 21:00 Tottenham vs Fulham
@@ -51,14 +49,18 @@ New Loop: e572a5178ff72eed7d1d751a18b4b3419699f370
 🇪🇸 Copa: 2ª Ronda
 👉 19:00 Real Ávila vs Getafe
 M+ LALIGA
-New Loop: cc9b7f5fe416069a2110da0909b0f915043c468b, 31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+New Loop: cc9b7f5fe416069a2110da0909b0f915043c468b, 
+
+31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 New Era III: 7108ad98920a87cc7dc857748e69a5d725890b98
 New Era VI: 0b5f802f2de6488b4023d0f05195486e19d81ed7
 
-M+ LALIGA 2
-New Loop: b8eb9c9868d487402569bba2d97a8af113d033fe
-Матч! HD
-SPORTV: a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+
+
+
+
+
+
 👉 21:00 Real Zaragoza vs Burgos CF
 M+ LALIGA 4
 New Loop: 22178d72e0f255dedd7e56f9474fea879289a6f1
@@ -78,9 +80,7 @@ New Era III: 7108ad98920a87cc7dc857748e69a5d725890b98
 New Era VI: 0b5f802f2de6488b4023d0f05195486e19d81ed7
 Матч! Футбол 2
 SPORTV: ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-👉 21:00 CD Coria vs Málaga
-M+ LALIGA 3
-New Loop: 571ce113b9d600a145766443d7417eccab2e1846
+
 
 🇮🇹 Coppa Italia: 1/8 de final
 👉 21:00 Juventus vs Sassuolo
@@ -175,6 +175,9 @@ New Era III: 62a5750be4d2218b1064f83afaac4770fd92350d
 SPORTV: 05004eac5955c789c41c4799cfedcf3b4468cb4a
 
 
+
+
+
 ➡️ 🗓Agenda de madrugada 04/12/2026 ⬅️
 
 🏀 BALONCESTO
@@ -208,7 +211,10 @@ New Era III: 62a5750be4d2218b1064f83afaac4770fd92350d
 SPORTV: 05004eac5955c789c41c4799cfedcf3b4468cb4a
 
 
-
+M+ LALIGA 2
+New Loop: b8eb9c9868d487402569bba2d97a8af113d033fe
+Матч! HD
+SPORTV: a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
 
 
 
@@ -390,6 +396,10 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 #EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga2.png"tvg-id="M+ LaLiga 3 HD"group-title="✔️EVENTOS✔️",03.12⚽Coria                                      21:00⚽Málaga                                                                                                                                                                                                            
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=dcd57d0d844f62c749a7532026b24e73b4e07d27
+
+#EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga2.png"tvg-id="M+ LaLiga 3 HD"group-title="✔️EVENTOS✔️",03.12⚽Coria                                      21:00⚽Málaga                                                                                                                                                                                                            
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=571ce113b9d600a145766443d7417eccab2e1846
 
 ⚽ Fútbol - 21:00
 🏆 COPA DEL REY

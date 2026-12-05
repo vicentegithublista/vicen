@@ -26,14 +26,7 @@ refresh="3600"
 
 
 
-LALIGA EA SPORTS
-R. Racing Club - RC Deportivo 14:00
-Rayo Vallecano - Levante UD 16:15
-FC Barcelona - RC Celta 21:00
-Liga
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-M+
-acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
+
 
 LALIGA HYPERMOTION
 Real Sociedad B - CD Leganés 14:00
@@ -172,6 +165,11 @@ http://127.0.0.1:6878/ace/getstream?id=076fcd76a8a57177547bc34f949a161f541168c6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
 
+
+#EXTINF:-1🏅tvg-logo="" tvg-id="Fight Box"group-title="✔️EVENTOS✔️",05.12🥊UFC MAIN EVENT                                       17:00🥊T2026 E98
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=822654b2c0db24d1de149cb21fdd44a3b968fbfa
+
 ⚽ Fútbol - 18:00
 🏆 SERIE A
 🆚 Frosinone - Inter
@@ -245,6 +243,7 @@ http://127.0.0.1:6878/ace/getstream?id=cc9b7f5fe416069a2110da0909b0f915043c468b
 #EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png"tvg-id="M+ LaLiga HD"group-title="✔️EVENTOS✔️",05.12⚽Barcelona                                       21:00⚽Celta                                                                                                                                                                                                               
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=7108ad98920a87cc7dc857748e69a5d725890b98
+
 
 
 

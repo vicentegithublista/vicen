@@ -26,7 +26,34 @@ refresh="3600"
 
 
 
+LALIGA EA SPORTS
+R. Racing Club - RC Deportivo 14:00
+Rayo Vallecano - Levante UD 16:15
+FC Barcelona - RC Celta 21:00
+Liga
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+M+
+acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 
+LALIGA HYPERMOTION
+Real Sociedad B - CD Leganés 14:00
+CE Sabadell - SD Eibar 16:15
+FC Andorra - Real Oviedo 18:30
+CD Tenerife - CD Eldense 21:00
+Hypermotion
+acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+1ª RFEF
+Cultural - Racing Ferrol 18:45
+Cartagena - Hércules 21:00
+acestream://af565d3fa5193d629eaf01b4fe080b734170d14e
+PREMIER LEAGUE
+Chelsea - Liverpool 13:30
+M+
+acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
+Manchester United - Coventry City 16:00
+Nottingham Forest - Brighton & Hove Albion 18:30
+Dzon 2
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
 
 
 #EXTINF:0🏁tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png"tvg-id="DAZN F1 HD"group-title="✔️EVENTOS✔️",05.12🏎️F1                                       11:30🏎️ABU DABI                                                                                     
@@ -176,6 +203,11 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 🏆 LALIGA EA SPORTS
 🆚 Villarreal CF - Real Sociedad
 🖥 M+ LALIGA 2
+
+
+#EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga2.png"tvg-id="M+ LaLiga 2 HD"group-title="✔️EVENTOS✔️",05.12⚽Villarreal                                      18:30⚽Real Sociedad                                                                                                                                                                                                                
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=e26e32779e026f1c51353b8fca92860765cf8e3c
 
 #EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga2.png"tvg-id="M+ LaLiga 2 HD"group-title="✔️EVENTOS✔️",05.12⚽Villarreal                                      18:30⚽Real Sociedad                                                                                                                                                                                                                
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
@@ -2223,6 +2255,22 @@ http://127.0.0.1:6878/ace/getstream?id=1b0bc4d4dcd609d3c092712e721392b199f50a62
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=314eb626864faf52e01624361bd6906b5406127f
 
+
+
+
+
+
+#EXTINF:-1🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" tvg-id="Eurosport 2 HD",group-title="🏅DEPORTES🏅",🄴🅄🅁🄾🅂🄿🄾🅁🅃 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=be1ab9f792dac014fc3ce8e7a52e6bdd92bea6c6
+
+#EXTINF:-1🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" tvg-id="Eurosport 2 HD",group-title="🏅DEPORTES🏅",🄴🅄🅁🄾🅂🄿🄾🅁🅃 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=f23811d7cebed9847ae7497bb082c1052d11b0b1
+
+#EXTINF:-1🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" tvg-id="Eurosport 2 HD",group-title="🏅DEPORTES🏅",🄴🅄🅁🄾🅂🄿🄾🅁🅃 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=dcc3be2e16b61b10557d8a7e954c5496ba5e4b60
 
 
 #EXTINF:-1🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" tvg-id="Eurosport 2 HD",group-title="🏅DEPORTES🏅",🄴🅄🅁🄾🅂🄿🄾🅁🅃 2

@@ -22,6 +22,118 @@ refresh="3600"
 #EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 
+➡️ 🗓Agenda de hoy, martes, 15/12/2026 ⬅️
+
+⚽️ FÚTBOL
+
+🇸🇦 Saudi Pro League
+👉 18:30 Al Ahli vs Al Ettifaq
+M+ Vamos 2
+M+ Liga de Campeones
+New Loop: e572a5178ff72eed7d1d751a18b4b3419699f370
+
+🇪🇸 Copa: 1/16 de Final
+👉 19:00 Zamora vs Real Betis
+LaLiga TV Bar
+M+ LALIGA 2
+New Loop: b8eb9c9868d487402569bba2d97a8af113d033fe
+👉 19:00 CE Europa vs Málaga
+M+ Liga de Campeones 2
+New Loop: 338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+👉 21:00 Real Zaragoza vs FC Barcelona
+La 1 TVE
+RTVE Play
+👉 21:00 FC Cartagena vs Sevilla FC
+LaLiga TV Bar
+M+ LALIGA
+New Loop: cc9b7f5fe416069a2110da0909b0f915043c468b, 31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+New Era III: 7108ad98920a87cc7dc857748e69a5d725890b98
+New Era VI: 0b5f802f2de6488b4023d0f05195486e19d81ed7
+
+🇮🇹 Coppa Italia: 1/8 de final
+👉 21:00 Bologna vs Palermo SSD
+DAZN 2
+New Loop: b0eabe0fdd02fdd165896236765a9b753a2ff516
+
+🏀 BALONCESTO
+
+🇪🇺 Euroliga: Liga Regular
+👉 18:00 Maccabi Tel Aviv BC vs Zalgiris Kaunas
+M+ Baloncesto
+👉 18:15 Anadolu Efes Istanbul vs BC Partizan Beograd
+M+ Baloncesto 3
+👉 20:15 Fenerbahce Istanbul vs Hapoel Tel Aviv BC
+M+ Baloncesto 4
+👉 20:30 Valencia Basket vs Dubai Basketball
+M+ Vamos
+New Loop: f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+New Era III: 86262568aa72b956b06ac67b1c310a32248a0e98
+👉 20:30 Virtus Bologna vs ASVEL Lyon-Villeurbanne
+M+ Baloncesto 5
+👉 20:45 Real Madrid Baloncesto vs FC Bayern Basketball
+M+ Baloncesto
+👉 20:45 Paris Basketball vs Olympiacos Piraeus
+M+ Baloncesto 3
+
+🇪🇺 Champions: Liga Regular
+👉 18:30 Salon Vilpas Vikings vs AEK BC
+DAZN App
+👉 20:00 Strasbourg Basket vs Galatasaray Istanbul
+DAZN App
+👉 20:00 Reggio Emilia vs Unicaja Málaga
+RTVE Play
+Teledeporte
+New Loop: 4048be88f84250719e864868e537612f389df48e
+👉 20:00 Legia Warszawa BC vs Cibona Zagreb
+DAZN App
+
+🇪🇺 Eurocup: Liga Regular
+👉 20:30 Kids&Us Manresa vs Bahçeşehir Koleji
+M+ Baloncesto 2
+Esport3
+
+🤾‍♂ BALONMANO
+
+🇪🇺 EHF Europeo Femenino: Main Round
+👉 15:00 Rumanía vs España
+RTVE Play
+Teledeporte
+New Loop: 4048be88f84250719e864868e537612f389df48e
+
+🥅⚽️ FÚTBOL SALA
+
+ Liga Prime: Torneo Apertura
+👉 19:00 Barça FS vs Jaén FS
+Esport3
+
+ Amistoso Femenino
+👉 19:00 España vs Portugal
+RTVE Play
+
+🎱 SNOOKER
+
+ Abierto de Escocia
+👉 14:00 Día 2 - 1ª ronda
+Eurosport 1
+New Era III: 62a5750be4d2218b1064f83afaac4770fd92350d
+SPORTV: 05004eac5955c789c41c4799cfedcf3b4468cb4a
+
+
+
+➡️ 🗓Agenda de madrugada 16/12/2026 ⬅️
+
+🏀 BALONCESTO
+
+🇺🇸 NBA: Liga Regular
+👉 02:00 Cleveland Cavaliers vs San Antonio Spurs
+DAZN Baloncesto
+
+
+
+
+Para consultar más IDs, puede pinchar aquí (https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/)
+
+
 ⚽ Fútbol - 19:00
 🏆 COPA DEL REY
 🆚 Zamora - Real Betis
@@ -75,7 +187,18 @@ http://127.0.0.1:6878/ace/getstream?id=86262568aa72b956b06ac67b1c310a32248a0e98
 🆚 Zaragoza - Barcelona
 🖥 LA 1
 
-#EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga2.png"tvg-id="M+ LaLiga 2 HD"group-title="✔️EVENTOS✔️",15.12⚽Zaragoza                                   21:00⚽Barcelona                                                                                                                                                                                                             
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="✔️EVENTOS✔️" tvg-name="La 1",15.12⚽Zaragoza                                   21:00⚽Barcelona
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+
+
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="✔️EVENTOS✔️" tvg-name="La 1",15.12⚽Zaragoza                                   21:00⚽Barcelona
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
+
+
+
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="✔️EVENTOS✔️" tvg-name="La 1",15.12⚽Zaragoza                                   21:00⚽Barcelona
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=be19cf03574b4b4fdc9a16cb5af01355097ec19c
 

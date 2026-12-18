@@ -55,6 +55,17 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 AtléticoM adrileño - Algeciras 19:00
 Ibiza - Murcia 21:15
 
+#EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png"tvg-id="Primera Federación"group-title="✔️EVENTOS✔️",18.12⚽️Madrileño                             19:00⚽️Algeciras
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=6adb885bc4b91164c17bcf99375b68c41abe6ac1
+
+#EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png"tvg-id="Primera Federación"group-title="✔️EVENTOS✔️",18.12⚽️Madrileño                             19:00⚽️Algeciras
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
+
+
+
+
 
 
 #EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png"tvg-id="Primera Federación"group-title="✔️EVENTOS✔️",18.12⚽️Madrileño                             19:00⚽️Algeciras
@@ -102,6 +113,14 @@ http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
 #EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Movistar%20Plus.png"tvg-id="MovistPlus HD"group-title="✔️EVENTOS✔️",18.12🏀Barcelona                              20:45🏀Virtus                                                                             
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=fa931cbc87dc9d66fdd30a9644e054b403960056
+
+#EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png"tvg-id="Primera Federación"group-title="✔️EVENTOS✔️",18.12⚽️Ibiza                             21:15⚽️Murcia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=6adb885bc4b91164c17bcf99375b68c41abe6ac1
+
+#EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png"tvg-id="Primera Federación"group-title="✔️EVENTOS✔️",18.12⚽️Ibiza                             21:15⚽️Murcia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
 
 
 

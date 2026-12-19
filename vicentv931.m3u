@@ -22,24 +22,7 @@ refresh="3600"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 
 
-
-
-Hora	Deporte	Competición	Evento	Canales
-08:20	Tiro	European Champions League de tiro	Final de Skeet M	Eurosport 1
-Ver enlaces
-08:50	Deportes de Invierno Deportes de Invierno	 Copa del mundo de combinada nórdica M - Ramsau	Trampolín normal - Día 2	Eurosport 2
-Ver enlaces
-09:50	Deportes de Invierno Deportes de Invierno	 Copa del mundo de combinada nórdica F - Ramsau	Trampolín normal - Día 2	Eurosport 2
-Ver enlaces
-10:15	Deportes de Invierno Deportes de Invierno	 Copa del mundo de esquí alpino F - Saint Moritz	Supergigante - Día 2	Eurosport 1
-Ver enlaces
-
-
-
 11:00	Fútbol Fútbol	 Superliga Infantil: Grupo Único (Madrid)	Rayo Vallecano Academy vs Real Madrid Academy	Real Madrid TV
-Ver enlaces
-
-
 
 #EXTINF:-1⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Real%20Madrid%20TV.png" tvg-id="Real Madrid TV"group-title="✔️EVENTOS✔️",19.12⚽️Rayo Vallecano                              11:00⚽️Real Madrid  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
@@ -49,48 +32,47 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=f5341f8fecbd060a7ad4ef812fef82fc7b0821b4
 
-#EXTINF:-1⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Real%20Madrid%20TV.png" tvg-id="Real Madrid TV"group-title="✔️EVENTOS✔️",19.12⚽️Rayo Vallecano                              11:00⚽️Real Madrid  
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
-http://127.0.0.1:6878/ace/getstream?id=1d78709bec29e808d3b1faac099aa80f256590b9
-
-
-
-11:00	Baloncesto Baloncesto	Basketbol Süper Ligi: Liga Regular	Manisa BBSK vs Frutti Extra Bursaspor	DAZN App
-11:00	Luge Luge	 Copa del mundo de luge F - Yanqing	Individual - 2ª manga	Eurosport 2
-Ver enlaces
-11:45	Deportes de Invierno Deportes de Invierno	 Copa del mundo de esquí alpino M - Val Gardena	Descenso - Día 2	Eurosport 1
-Ver enlaces
-12:00	Fútbol Fútbol	 Bundesliga F	FC Köln Femenino vs Stuttgart Frauen	DAZN App Gratis
-12:00	Baloncesto Baloncesto	Liga U: Primera Fase	Valencia Basket B vs Fundación CB Canarias	DAZN App Gratis
-Ver enlaces
-12:00	Fútbol Sala Fútbol Sala	Liga Prime: Torneo Apertura	Jimbee Cartagena FS vs Palma Futsal	RTVE Play App
-Ver enlaces
-13:00	Fútbol Fútbol	 Bundesliga Segunda	St. Pauli vs Hertha Berlin	DAZN 3 PT, Eleven Sports 3 PL
-Ver enlaces
-
-
-
-13:00	Fútbol Fútbol	 1RFEF: Grupo 1	Ponferradina vs Bilbao Athletic	Primera Federación
-Ver enlaces
-13:00	Hockey Patines Hockey Patines	OK Liga Femenina	Club Patín Fraga vs Gijón HC	RTVE Play App
-13:00	Deportes de Invierno Deportes de Invierno	 Copa del mundo de saltos de esquí F - Engelberg	Trampolín largo - Día 1	Eurosport 2
-Ver enlaces
-
-
-
-
-13:30	Fútbol Fútbol	 Premier	Brentford vs Newcastle	DAZN 1, TNT Sports 1, beIN SPORTS 3 TR, DAZN 1 PT
-Ver enlaces
-13:30	Baloncesto Baloncesto	Basketbol Süper Ligi: Liga Regular	Petkimspor Kulübü vs Karsiyaka Basket	DAZN App
-13:50	Ciclismo Ciclismo	 Copa del Mundo Ciclocross: Amberes (Bélgica)	No disponible	HBO MAX App, RTVE Play App
-Ver enlaces
-
-
 
 
 
 14:00	Fútbol Fútbol	 Primera	Sevilla FC vs Racing Santander	DAZN LaLiga, DAZN App Gratis, LaLiga TV Bar, DAZN 2 PT, Матч! Футбол 2, Ziggo Sport 2
-Ver enlaces
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=f43ef903dc750610978b47df47a0cb389413fe61
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=3097d7e7ff0fe414711ee067a841168b6f5671cb
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=d617b21308586dd2e7519d100908373e016d10d6
+
+
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="✔️EVENTOS✔️",19.12⚽️Sevilla                            14:00⚽️Racing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
+
+
+
+
+
+
+
 14:00	Fútbol Fútbol	 Segunda	Sabadell vs UD Las Palmas	LALIGA TV Hypermotion
 Ver enlaces
 14:00	Snooker Snooker	 Abierto de Escocia	Semifinales	Eurosport 1

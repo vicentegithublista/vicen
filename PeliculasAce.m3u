@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg" ,Mother Mary (2026) BluRay Rip [5.7*]
-acestream://8f2b4393ef47f35ecaef4e062aa56ed6ac0c6c8f
+http://127.0.0.1:6878/ace/getstream?id=8f2b4393ef47f35ecaef4e062aa56ed6ac0c6c8f
 #EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg" ,Mother Mary (2026) BluRay 720p [5.7*]
 acestream://b049a8061cdef92273ea21b62b1bf441dc1e384d
 #EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg" ,Mother Mary (2026) BluRay 1080p [5.7*]

@@ -1,5 +1,17 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",Superman (2025) BluRay Rip [7.7]
+http://127.0.0.1:6878/ace/getstream?id=d5e87a25ca1c603f48ab3d4ca896b12b5f6d7281
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/rmTVgrYx06UuXirxQgDYYvJ8pwq.jpg" ,Street Fighter (2026) BluRay Rip [6.5*]
+http://127.0.0.1:6878/ace/getstream?id=3ea2724a427a0749baf57bcb016b77bc70e2f285
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5pXRYTycaeW6dEgsCrd4mYPmxM.jpg",Como entrenar a tu dragon  (2025) BluRay Rip [8.0]
+http://127.0.0.1:6878/ace/getstream?id=fbb75e12cbff213b10cd7f058eecf7c01a66b164
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg" ,Sentido y sensibilidad (2026) BluRay Rip [7.2*]
+http://127.0.0.1:6878/ace/getstream?id=53a1ccf67cd9ca3f3e3779f89b22cacefb448749
+
 #EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg" ,Mother Mary (2026) BluRay Rip [5.7*]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=8f2b4393ef47f35ecaef4e062aa56ed6ac0c6c8f
@@ -31,3 +43,33 @@ http://127.0.0.1:6878/ace/getstream?id=06baa89af32ec2a6adc64e9d1755f1745cb32f9e
 #EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/sNxXmID2GZT4dvQNDbKdTkZPyl6.jpg" ,Whalefall (2026) BluRay Rip [7.2*]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=4b8f7e227b20a68164d3b031b06f59a3c5178791
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/ca1kEKtTgMeCPipkcneVSPzj0NC.jpg" ,Motor City (2026) BluRay Rip [6.4*]
+http://127.0.0.1:6878/ace/getstream?id=eedd2717125f9842b16dfd127f7a01c29e1e964e
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg" ,Guardianes de la noche (2025) BluRay Rip [8.8*]
+http://127.0.0.1:6878/ace/getstream?id=2ce8fdffcbe10cba007274529bb7c17c2fb202d2
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/oopxuxdHrjHJ0hQ3kzOXwnt4psh.jpg" ,El amor que permanece (2025) BluRay Rip [6.4*]
+http://127.0.0.1:6878/ace/getstream?id=788780ec1834bef531b1a2d5f4d30501fe9f1dec
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/f8GUHZjNPSGLjUhi7HzVn9541bY.jpg" ,Ballistic (2026) BluRay Rip [5.8*]
+http://127.0.0.1:6878/ace/getstream?id=8e0a6e912bba031fc39de2daea08a1ba2f23a9ad
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/h5hONXZ4hPgniv1DXMB1IZohhpO.jpg" ,Bad Genius (2024) BluRay Rip [6.8*]
+http://127.0.0.1:6878/ace/getstream?id=87bb7f5e32a90d2e1b3a45f68a4801e6c4a74688
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/hbZ7Jyv2iq2rvHJpoi3E5dfrqrx.jpg" ,Fama tardia (2026) BluRay Rip [5.8*]
+http://127.0.0.1:6878/ace/getstream?id=2d97f79a5229e1ef00ee154a3cc35c83d64c495f
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/3BrcqOLQDp8WMCYb6kDdvqSTYnM.jpg" ,Vitoria (2025) BluRay Rip [7.6*]
+http://127.0.0.1:6878/ace/getstream?id=e5c891d3bb11c0b937f8767df15026099bd86ca4
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/AkNV3r4vobzovSaIbLI7P1VkNRS.jpg" ,Victimas del dia (2025) BluRay Rip [7.6*]
+http://127.0.0.1:6878/ace/getstream?id=44cba823710eaafeeec41479e09819e5db334f7b
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg" ,El nino (2026) BluRay Rip [7.9*]
+http://127.0.0.1:6878/ace/getstream?id=a9d89455bd151bbf951f3e7b3bfaba70ae1f6d41
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/hUpdCaO4fB21E1k23tUusOkYwiq.jpg" ,La ventana abierta (2026) BluRay Rip [5.9*]
+http://127.0.0.1:6878/ace/getstream?id=bc2faed6bf24e4cfd0f2c8549490dbbfcf088323

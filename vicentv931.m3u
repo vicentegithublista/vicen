@@ -71,13 +71,77 @@ http://127.0.0.1:6878/ace/getstream?id=fcf6ee42726b8daa1d9de91a399ab841b75e5a72
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=658fd7ddaffbcf2985cd25028c0f755e88583c21
 
-#EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png"tvg-id="M+ LaLiga HD"🎅EVENTOS🎅",24.12🎄⚽M+ LaLiga🎄                                                                                                                                                                                                                
+#EXTINF:0⚽️tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png"tvg-id="M+ LaLiga HD"group-title="🎅EVENTOS🎅",24.12🎄⚽M+ LaLiga🎄                                                                                                                                                                                                                
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 
-#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"🎅EVENTOS🎅",24.12🎄DAZN LaLiga🎄
+#EXTINF:0⚽️tvg-id="DAZN LaLiga HD"tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"group-title="🎅EVENTOS🎅",24.12🎄DAZN LaLiga🎄
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?infohash=8a25653a2f774f4ae1062d38a30dcd714d304a3a
+
+
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg"group-title="🎅EVENTOS🎅",La Odisea (2026) BluRay Rip [8.2*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=5a56d442db1f27d23af6139bf66ec68aabd6ade2
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/ygerWK11AeNZkzs7UNP36Attv6d.jpg"group-title="🎅EVENTOS🎅",En el corazon de la bestia (2026) BluRay Rip [7.3*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=ce141069b3142571c8465e4fa4cefd9d32108249
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/bb9yLsLr5NxCC10J98nYtIMOMyn.jpg"group-title="🎅EVENTOS🎅",La bola negra (2026) BluRay Rip [8.5*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=8a1e8bc81694915a41a7272189e19947a7a6b0c3
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/vrLEVObLGbUinE4sC4Lqao2dK0E.jpg"group-title="🎅EVENTOS🎅",Resident Evil (2026) BluRay Rip [7.4*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=bc7e9436ce317d6c75bd027ce54f2d042549dddb
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/cAvdDPtiuVCauhjCwqK4EX2woHL.jpg"group-title="🎅EVENTOS🎅",Scary Movie (2026) BluRay Rip [6.5*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=83cb0c6fd143b2844582f3c7b14a55a2c6273aba
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/A6kqScyPEsn6akDS5HyPf9jE4Od.jpg"group-title="🎅EVENTOS🎅",He-Man y los masters del universo (2026) BluRay Rip [7.3*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=f5154343321ea511703d902bcca81f2f1fe7033e
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg"group-title="🎅EVENTOS🎅",Superman (2025) BluRay Rip [7.7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=d5e87a25ca1c603f48ab3d4ca896b12b5f6d7281
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/rmTVgrYx06UuXirxQgDYYvJ8pwq.jpg"group-title="🎅EVENTOS🎅",Street Fighter (2026) BluRay Rip [6.5*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=3ea2724a427a0749baf57bcb016b77bc70e2f285
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg"group-title="🎅EVENTOS🎅",En busca del saco magico (2026) BluRay Rip [6.6*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=d9fb2813dc29d371675b80cda39f8867f7a65bb3
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5pXRYTycaeW6dEgsCrd4mYPmxM.jpg"group-title="🎅EVENTOS🎅",Como entrenar a tu dragon  (2025) BluRay Rip [8.0]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=fbb75e12cbff213b10cd7f058eecf7c01a66b164
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg"group-title="🎅EVENTOS🎅",Sentido y sensibilidad (2026) BluRay Rip [7.2*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=53a1ccf67cd9ca3f3e3779f89b22cacefb448749
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg"group-title="🎅EVENTOS🎅",El camino del pequeno guerrero (2026) BluRay Rip [7.5*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=f228c5b93da0e422ae247b7bd3d30bbc4667dd00
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/1amYmUeoBi23kGcR2pWQclEzXk2.jpg"group-title="🎅EVENTOS🎅",Perfectos mentirosos (2026) BluRay Rip [7.1*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=33cc2d40c1879e6bf8437f0e78b2d3a7e973af4f
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg"group-title="🎅EVENTOS🎅",Mother Mary (2026) BluRay Rip [5.7*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=8f2b4393ef47f35ecaef4e062aa56ed6ac0c6c8f
+
+#EXTINF:-1 tvg-logo="https://www.themoviedb.org/t/p/w1280/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg"group-title="🎅EVENTOS🎅",The Gallerist (2026) BluRay Rip [6.6*]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?id=e1d852a13e8b62799175c4c26cd6f92503472a74
+
+
 
 
 

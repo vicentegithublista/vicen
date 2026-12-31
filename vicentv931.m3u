@@ -2006,13 +2006,17 @@ http://127.0.0.1:6878/ace/getstream?infohash=0c275618ee1208904bc4e7941a695903fb4
 http://127.0.0.1:6878/ace/getstream?infohash=1d793846735ff278ad1e27ed447bd0088df52f91
 
 
-EXTINF:0🌍tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telecinco.png"tvg-id="Telecinco HD"group-title="🌍GLOBAL🌍",🇪🇸Telecinco🇪🇸                                                                       
+#EXTINF:0🌍tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telecinco.png"tvg-id="Telecinco HD"group-title="🌍GLOBAL🌍",🇪🇸Telecinco🇪🇸                                                                       
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
-http://127.0.0.1:6878/ace/getstream?id=42d47a6acf224edeef29f89409ecc5e4cc1f52b1
+http://m.naxora.xyz:80/stream/gnzQ88rMe2/dqbcGgC3NY/736533.ts
 
 #EXTINF:0🌍tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20Sexta.png"tvg-id="La Sexta HD"group-title="🌍GLOBAL🌍",🇪🇸La Sexta🇪🇸                                                                       
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 http://127.0.0.1:6878/ace/getstream?infohash=1d349b65c0ef3a85533f22ec9d792f41520def47
+
+#EXTINF:0🌍tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telemadrid.png"tvg-id="Telemadrid"group-title="🌍GLOBAL🌍",🇪🇸Telemadrid🇪🇸                                                                       
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://m.naxora.xyz:80/stream/gnzQ88rMe2/dqbcGgC3NY/967837.ts
 
 #EXTINF:0🏅tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Canal%20FlixOl%C3%A9%201.png"tvg-id="Canal FlixOlé 1"group-title="🌍GLOBAL🌍",🇪🇸FLIXOLE🇪🇸                                                                             
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160

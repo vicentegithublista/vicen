@@ -21,6 +21,13 @@ refresh="3600"
 #EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 
+
+
+
+
+
+
+
 ⚽ Fútbol - 18:00
 🏆 LIGA SAUDÍ
 🆚 Al Ittihad - Al Taawoun
@@ -1981,6 +1988,9 @@ http://127.0.0.1:6878/ace/getstream?infohash=0c275618ee1208904bc4e7941a695903fb4
 http://127.0.0.1:6878/ace/getstream?infohash=1d793846735ff278ad1e27ed447bd0088df52f91
 
 
+#EXTINF:0🌍tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telecinco.png"tvg-id="Telecinco HD"group-title="🌍GLOBAL🌍",🇪🇸Telecinco🇪🇸                                                                       
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+http://127.0.0.1:6878/ace/getstream?infohash=955b9fabcc830d27934f0eccb3d353422ecea2bb
 
 #EXTINF:0🌍tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20Sexta.png"tvg-id="La Sexta HD"group-title="🌍GLOBAL🌍",🇪🇸La Sexta🇪🇸                                                                       
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
